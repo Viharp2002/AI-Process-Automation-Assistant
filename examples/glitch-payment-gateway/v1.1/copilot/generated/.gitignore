@@ -1,0 +1,42 @@
+# Git Ignore — Glitch Payment Gateway
+
+# Dependencies
+/vendor/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# WordPress (local dev)
+/wordpress/
+/wp-content/
+
+# Build artifacts
+/build/
+/dist/
+
+# PHPUnit
+/.phpunit.result.cache
+/phpunit.xml
+
+# Composer
+/composer.lock
+
+# Debug
+/debug.log
+/error_log

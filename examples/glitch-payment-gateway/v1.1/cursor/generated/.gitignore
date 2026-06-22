@@ -1,0 +1,10 @@
+# Glitch Payment Gateway
+node_modules/
+vendor/
+.env
+.env.local
+.DS_Store
+*.log
+/wp-content/
+/wordpress/
+docker-compose.override.yml

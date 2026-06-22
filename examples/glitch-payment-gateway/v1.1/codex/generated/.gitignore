@@ -1,0 +1,29 @@
+# WordPress / WooCommerce
+*.log
+/vendor/
+/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Docker
+docker-compose.override.yml
+
+# PHP
+/phpunit.xml
+/coverage/
+
+# Build artifacts
+*.zip
+*.tar.gz
